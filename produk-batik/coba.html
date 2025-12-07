@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sticky Footer (Non-Flex)</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+    }
+
+    .page-wrapper {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .content {
+      flex: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page-wrapper">
+    <div class="content container py-5">
+      <h1>Selamat Datang di UMKM</h1>
+      <p>Konten ini bisa pendek, tapi footer tetap di bawah</p>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white">
+      <div class="container text-center py-3">
+        <h5>&copy; 2025 UMKM PAKAIAN | BAJU BATIK KEKINIAN</h5>
+      </div>
+    </footer>
+  </div>
+
+</body>
+</html>
